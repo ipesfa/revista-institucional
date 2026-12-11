@@ -297,6 +297,17 @@ export default function AcercaDePage() {
       ),
       types: [],
     },
+    {
+      title: "LITERATURAS BREVES",
+      description: (
+        <div>
+          <p className="text-justify mb-4">
+            Promover y divulgar escritos ficcionales y no ficcionales originales e inéditos de estudiantes y docentes, además de escritoras y escritores locales invitadas/os. Publicaremos textos incluidos en cualquiera de los géneros literarios: cuentos, poemas, dramas breves, ensayos, crónicas y otros, con una extensión máxima de 1.500 palabras.
+          </p>
+        </div>
+      ),
+      types: [],
+    },
   ]
 
   // Datos de las directrices para autores
@@ -316,7 +327,7 @@ export default function AcercaDePage() {
             <li>Ensayos académicos</li>
             <li>Artículos científicos</li>
             <li>Dilemas y coyunturas</li>
-            <li>Relatos breves</li>
+            <li>Literaturas breves</li>
             <li>Reseñas bibliográficas</li>
             <li>Entrevistas</li>
           </ul>
@@ -342,6 +353,102 @@ export default function AcercaDePage() {
           <p className="text-justify">
             Los autores deben asegurar que los datos y resultados expuestos en el trabajo son originales y no han sido copiados, inventados, distorsionados o manipulados.
             Los autores se comprometen a enviar textos originales sin incurrir en prácticas ilegítimas de plagio.
+          </p>
+        </div>
+      ),
+    },
+    {
+      title: "Política sobre el uso de inteligencia artificial",
+      content: (
+        <div className="space-y-4">
+          <p className="text-justify">
+            FA Revista admite el uso de inteligencia artificial en la preparación de manuscritos bajo tres condiciones (autoría exclusivamente humana, declaración obligatoria y responsabilidad plena de los/las autores/as), en línea con COPE, ICMJE, SciELO y las principales editoriales.
+          </p>
+          <h4 className="font-semibold text-gray-900 pt-2">Artículo 1. Alcance y definiciones</h4>
+          <p className="text-justify">
+            Esta política rige para todo manuscrito enviado a FA Revista y alcanza a autores/as, revisores/as y equipo editorial.
+          </p>
+          <p className="text-justify">
+            Se entiende por inteligencia artificial generativa (IAG) toda herramienta capaz de producir texto, imágenes, código, datos u otros contenidos a partir de instrucciones (modelos de lenguaje, asistentes conversacionales, generadores de imágenes). Se entiende por herramientas asistivas aquellas que se limitan a sugerir correcciones de ortografía, gramática y puntuación sobre un texto ya escrito por los/las autores/as.
+          </p>
+          <h4 className="font-semibold text-gray-900 pt-2">Artículo 2. Autoría</h4>
+          <p className="text-justify">
+            La autoría es exclusivamente humana. Las herramientas de IA no pueden figurar como autoras ni coautoras, porque no pueden asumir responsabilidad por el trabajo, declarar conflictos de interés ni ceder derechos.
+          </p>
+          <p className="text-justify">
+            Tampoco se citan como fuente primaria de información. Cuando una afirmación provenga de una herramienta de IA, se cita la fuente original, previamente leída y verificada por los/las autores/as.
+          </p>
+          <h4 className="font-semibold text-gray-900 pt-2">Artículo 3. Usos admitidos</h4>
+          <p className="text-justify">
+            La revista admite el uso de IAG, con supervisión humana y declaración (artículo 5), como apoyo en las siguientes tareas.
+          </p>
+          <ul className="list-disc list-inside space-y-1 text-justify ml-4">
+            <li>Mejora de la redacción, la legibilidad y la organización del texto.</li>
+            <li>Traducción del manuscrito o de alguna de sus partes.</li>
+            <li>Búsqueda, clasificación y síntesis preliminar de bibliografía, siempre que cada fuente citada haya sido leída y verificada.</li>
+            <li>Generación o revisión de código y apoyo en el procesamiento y análisis de datos, con descripción reproducible en la metodología.</li>
+            <li>Elaboración de figuras explicativas en los términos del artículo 8.</li>
+          </ul>
+          <p className="text-justify">
+            El uso de IAG no reemplaza las tareas intelectuales que definen la autoría (formulación del problema, decisiones teóricas y metodológicas, interpretación de los datos y elaboración de las conclusiones).
+          </p>
+          <h4 className="font-semibold text-gray-900 pt-2">Artículo 4. Usos no admitidos</h4>
+          <p className="text-justify">
+            No se admite el uso de IAG para los siguientes fines.
+          </p>
+          <ul className="list-disc list-inside space-y-1 text-justify ml-4">
+            <li>Fabricar, alterar o completar datos, resultados, testimonios o citas de participantes.</li>
+            <li>Incluir referencias inexistentes, no verificadas o que no respalden lo que se afirma.</li>
+            <li>Generar el manuscrito o sus secciones sustantivas sin elaboración intelectual propia.</li>
+            <li>Presentar como propio contenido generado sin revisión crítica ni declaración.</li>
+            <li>Ingresar en herramientas abiertas datos personales o material que permita identificar participantes (artículo 7).</li>
+          </ul>
+          <h4 className="font-semibold text-gray-900 pt-2">Artículo 5. Declaración obligatoria</h4>
+          <p className="text-justify">
+            Todo uso de IAG debe declararse en el formulario o mail de envío y en el manuscrito, en nota al pie al comienzo del trabajo bajo el título “Declaración de uso de inteligencia artificial”.
+          </p>
+          <p className="text-justify">
+            La declaración indica la herramienta, su versión y desarrollador, la finalidad del uso, las secciones alcanzadas y el modo en que los/las autores/as revisaron el resultado. Cuando la IA forme parte del proceso de investigación (recolección, procesamiento o análisis de datos), el uso se describe además en la metodología con el detalle necesario para su evaluación.
+          </p>
+          <p className="text-justify">
+            El uso de herramientas asistivas no requiere declaración. Si no se utilizó IAG, se lo consigna de manera expresa.
+          </p>
+          <p className="text-justify">
+            Se sugieren las siguientes fórmulas.
+          </p>
+          <ul className="list-disc list-inside space-y-1 text-justify ml-4">
+            <li>Durante la preparación de este trabajo los/las autores/as utilizaron [herramienta, versión y desarrollador] con el fin de [finalidad] en [secciones]. Luego revisaron y editaron el contenido y asumen plena responsabilidad por el texto publicado.</li>
+            <li>Los/las autores/as declaran no haber utilizado herramientas de inteligencia artificial generativa en la elaboración de este trabajo.</li>
+          </ul>
+          <h4 className="font-semibold text-gray-900 pt-2">Artículo 6. Responsabilidad y verificación</h4>
+          <p className="text-justify">
+            Los/las autores/as responden por la totalidad del manuscrito, incluidas las partes elaboradas con asistencia de IA, y por su exactitud, su originalidad y el respeto de los derechos de terceros. Les corresponde verificar los datos, las afirmaciones y cada una de las referencias, dado que estas herramientas pueden producir información incorrecta, sesgada o inexistente.
+          </p>
+          <h4 className="font-semibold text-gray-900 pt-2">Artículo 7. Datos de participantes y confidencialidad</h4>
+          <p className="text-justify">
+            No se ingresan en herramientas que retengan o reutilicen la información datos personales, transcripciones de entrevistas, registros de aula, relatos biográficos ni otro material que permita identificar a participantes o instituciones. La excepción requiere que el consentimiento informado lo haya previsto de manera expresa y que la herramienta garantice la confidencialidad, y se declara conforme al artículo 5.
+          </p>
+          <h4 className="font-semibold text-gray-900 pt-2">Artículo 8. Figuras e imágenes</h4>
+          <p className="text-justify">
+            Se admiten figuras explicativas elaboradas con IA (esquemas conceptuales, diagramas de flujo, líneas de tiempo), con indicación de la herramienta en el epígrafe. Las visualizaciones de datos se admiten solo cuando derivan directamente de los datos de la investigación y el procedimiento es reproducible.
+          </p>
+          <p className="text-justify">
+            No se admiten imágenes generadas o alteradas con IA que se presenten como evidencia empírica (fotografías, producciones de estudiantes, documentos).
+          </p>
+          <h4 className="font-semibold text-gray-900 pt-2">Artículo 9. Evaluación y edición</h4>
+          <p className="text-justify">
+            Los/las revisores/as y el equipo editorial no cargan manuscritos inéditos, ni partes de ellos, en herramientas de IA que no garanticen la confidencialidad. Los/las revisores/as pueden usar IA para mejorar la redacción de su dictamen y deben declararlo. La valoración científica del manuscrito es personal e indelegable, y las decisiones editoriales son siempre humanas.
+          </p>
+          <h4 className="font-semibold text-gray-900 pt-2">Artículo 10. Incumplimiento</h4>
+          <p className="text-justify">
+            El uso de IA declarado y conforme a esta política no constituye causal de rechazo. La omisión de la declaración o el uso no admitido facultan a la revista a rechazar el manuscrito en cualquier etapa del proceso. Si se detectan después de la publicación, se procederá a la corrección o la retractación.
+          </p>
+          <p className="text-justify">
+            La revista no funda sus decisiones exclusivamente en detectores automáticos de texto. Ante indicios de uso no declarado, solicita a los/las autores/as las aclaraciones y los registros previstos en el artículo 6.
+          </p>
+          <h4 className="font-semibold text-gray-900 pt-2">Artículo 11. Revisión de la política</h4>
+          <p className="text-justify">
+            Esta política se revisa al menos una vez por año, en atención a la evolución de las herramientas y de los estándares internacionales de ética editorial.
           </p>
         </div>
       ),

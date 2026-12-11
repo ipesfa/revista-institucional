@@ -55,7 +55,7 @@ export function Header() {
               <DropdownMenuTrigger asChild>
                 <Button 
                   variant="ghost" 
-                  className="flex items-center gap-1 px-2 text-sm font-medium text-white hover:text-blue-200 transition-colors tracking-wide bg-transparent hover:bg-transparent border-none outline-none focus:outline-none focus-visible:outline-none shadow-none ring-0 focus:ring-0 data-[state=open]:outline-none data-[state=open]:ring-0 data-[state=open]:shadow-none"
+                  className="flex items-center gap-1 px-2 text-sm font-medium text-white hover:text-blue-200 transition-colors tracking-wide bg-transparent hover:bg-transparent border-none outline-none focus:outline-none focus-visible:outline-none shadow-none ring-0 focus:ring-0 focus-visible:ring-0 focus-visible:ring-offset-0 data-[state=open]:outline-none data-[state=open]:ring-0 data-[state=open]:shadow-none"
                 >
                   <span>Acerca de</span>
                   <ChevronDown className="h-4 w-4 text-white" />
@@ -116,7 +116,7 @@ function MobileMenu() {
   return (
     <DropdownMenu>
       <DropdownMenuTrigger asChild>
-        <Button variant="ghost" size="icon" className="h-9 w-9 text-white">
+        <Button variant="ghost" size="icon" className="h-9 w-9 text-white focus-visible:ring-0 focus-visible:ring-offset-0">
           <Menu className="h-5 w-5 text-white" />
           <span className="sr-only">Abrir menú</span>
         </Button>
