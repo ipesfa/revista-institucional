@@ -444,7 +444,7 @@ export default function AcercaDePage() {
             El uso de IA declarado y conforme a esta política no constituye causal de rechazo. La omisión de la declaración o el uso no admitido facultan a la revista a rechazar el manuscrito en cualquier etapa del proceso. Si se detectan después de la publicación, se procederá a la corrección o la retractación.
           </p>
           <p className="text-justify">
-            La revista no funda sus decisiones exclusivamente en detectores automáticos de texto. Ante indicios de uso no declarado, solicita a los/las autores/as las aclaraciones y los registros previstos en el artículo 6.
+            La revista no funda sus decisiones exclusivamente en detectores automáticos de texto. Ante indicios de uso no declarado, solicita a los/las autores/as las aclaraciones correspondientes.
           </p>
           <h4 className="font-semibold text-gray-900 pt-2">Artículo 11. Revisión de la política</h4>
           <p className="text-justify">
