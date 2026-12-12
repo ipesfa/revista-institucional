@@ -12,102 +12,10 @@ import {
   DialogTitle,
 } from "@/components/ui/dialog"
 
-interface Article {
-  id: string
-  title: string
-  authors: string[]
-  section: string
-  pdfUrl?: string
-  dossierEditor?: string
-}
+import { SITE_URL, volumenActual } from "@/lib/articulos"
+import { BotonCompartir } from "@/components/boton-compartir"
 
-interface Section {
-  name: string
-  articles: Article[]
-  subsections?: Section[]
-}
-
-const sections: Section[] = [
-  {
-    name: "Prácticas y experiencias educativas",
-    articles: [
-      {
-        id: "practicas-v4-1",
-        title: "Cuando las pantallas se apagan… Ser humanos o ser silicio",
-        authors: ["Mario Alejandro Hernández"],
-        section: "Prácticas y experiencias educativas",
-        pdfUrl: "/PDF/V4/1- articulo_hernandez_ser_humanos.pdf"
-      }
-    ]
-  },
-  {
-    name: "Artículos científicos",
-    articles: [
-      {
-        id: "cientificos-v4-1",
-        title: "Entre la emancipación pedagógica y la acreditación estatal: Tensiones y prácticas de evaluación en un Bachillerato Popular de Tierra del Fuego, Antártida e Islas del Atlántico Sur, Argentina",
-        authors: ["Gustavo Gabriel Gómez Ciavatelli", "Liliana Mónica Ángel"],
-        section: "Artículos científicos",
-        pdfUrl: "/PDF/V4/2- articulo_gomez_angel.pdf"
-      }
-    ]
-  },
-  {
-    name: "Reseñas bibliográficas",
-    articles: [
-      {
-        id: "resenas-v4-1",
-        title: "Reseña: Desde el sur de las ciencias. Cultura, arte y política",
-        authors: ["Vanina Carla Perazzo", "Shion-en Cenatiempo"],
-        section: "Reseñas bibliográficas",
-        pdfUrl: "/PDF/V4/3- articulo_perazzo_cenatiempo_resena.pdf"
-      }
-    ]
-  },
-  {
-    name: "Entrevistas",
-    articles: [
-      {
-        id: "entrevistas-v4-1",
-        title: "La dirección escolar como construcción pedagógica y política: los desafíos de hacer que las cosas sucedan. Entrevista a Graciela Krichesky",
-        authors: ["Gustavo Gabriel Gómez Ciavatelli"],
-        section: "Entrevistas",
-        pdfUrl: "/PDF/V4/4- articulo_gomez_entrevista_krichesky.pdf"
-      }
-    ]
-  },
-  {
-    name: "Dilemas y coyunturas",
-    articles: [
-      {
-        id: "dilemas-v4-1",
-        title: "Hijos en depósito. Discapacidad y vulnerabilidad",
-        authors: ["Eliana de Constancio", "Jorgelina Maggio", "Micaela Bartolleli"],
-        section: "Dilemas y coyunturas",
-        pdfUrl: "/PDF/V4/5- articulo_deconstancio_maggio_bartolleli_hijos.pdf"
-      }
-    ]
-  },
-  {
-    name: "Literaturas Breves",
-    articles: [
-      {
-        id: "literaturas-v4-1",
-        title: "Correteando andamios",
-        authors: ["Mario Alejandro Hernández"],
-        section: "Literaturas Breves",
-        pdfUrl: "/PDF/V4/6- articulo_hernandez_correteando_andamios.pdf"
-      },
-      {
-        id: "literaturas-v4-2",
-        title: "Barro",
-        authors: ["Juan Nebeneinander"],
-        section: "Literaturas Breves",
-        pdfUrl: "/PDF/V4/7- articulo_alfonsi_barro.pdf"
-      }
-    ]
-  }
-]
+const sections = volumenActual.secciones
 
 export default function Home() {
   const [previewPdf, setPreviewPdf] = useState<{ url: string; title: string } | null>(null)
@@ -300,7 +208,9 @@ export default function Home() {
                               <div className="flex flex-col md:flex-row justify-between items-start gap-4">
                                 <div className="flex-1">
                                   <CardTitle className="text-lg md:text-xl mb-3 text-gray-900 leading-relaxed">
-                                    {article.title}
+                                    <Link href={`/articulos/${article.slug}`} className="hover:text-blue-800 hover:underline underline-offset-4">
+                                      {article.title}
+                                    </Link>
                                   </CardTitle>
                                   {article.dossierEditor && (
                                     <div className="text-sm text-gray-600 mb-2">
@@ -332,6 +242,7 @@ export default function Home() {
                                   >
                                     Descargar PDF
                                   </Button>
+                                  <BotonCompartir url={`${SITE_URL}/articulos/${article.slug}`} titulo={article.title} />
                                 </div>
                               </div>
                             </CardHeader>
@@ -355,7 +266,9 @@ export default function Home() {
                                     <div className="flex flex-col md:flex-row justify-between items-start gap-4">
                                       <div className="flex-1">
                                         <CardTitle className="text-lg md:text-xl mb-3 text-gray-900 leading-relaxed">
-                                          {article.title}
+                                          <Link href={`/articulos/${article.slug}`} className="hover:text-blue-800 hover:underline underline-offset-4">
+                                            {article.title}
+                                          </Link>
                                         </CardTitle>
                                         {article.dossierEditor && (
                                           <div className="text-sm text-gray-600 mb-2">
@@ -385,6 +298,7 @@ export default function Home() {
                                         >
                                           Descargar PDF
                                         </Button>
+                                        <BotonCompartir url={`${SITE_URL}/articulos/${article.slug}`} titulo={article.title} />
                                       </div>
                                     </div>
                                   </CardHeader>
