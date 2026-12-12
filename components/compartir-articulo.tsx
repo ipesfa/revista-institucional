@@ -41,9 +41,9 @@ export function CompartirArticulo({ url, titulo }: Props) {
   return (
     <div className="flex flex-wrap items-center gap-2">
       <span className="text-sm font-medium text-gray-600 mr-1">Compartir:</span>
-      <Button asChild className="bg-[#25D366] hover:bg-[#1ebe5b] text-white">
+      <Button asChild variant="outline" className="border-blue-800 text-blue-800 hover:bg-blue-50">
         <a href={`https://wa.me/?text=${textoWhatsApp}`} target="_blank" rel="noopener noreferrer">
-          <IconoWhatsApp aria-hidden="true" />
+          <IconoWhatsApp className="text-[#25D366]" aria-hidden="true" />
           WhatsApp
         </a>
       </Button>
