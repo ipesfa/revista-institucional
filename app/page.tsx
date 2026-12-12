@@ -29,73 +29,62 @@ interface Section {
 
 const sections: Section[] = [
   {
-    name: "Dossier - La historia regional en debate. Aportes, desafíos y horizontes colectivos de producción",
+    name: "Prácticas y experiencias educativas",
     articles: [
       {
-        id: "dossier-v3-1",
-        title: "Historia regional, una aproximación historiográfica",
-        authors: ["Darío Gutiérrez"],
-        section: "Dossier",
-        pdfUrl: "/PDF/V3/1- articulo_gutierrez_historia_regional.pdf"
-      },
+        id: "practicas-v4-1",
+        title: "Cuando las pantallas se apagan… Ser humanos o ser silicio",
+        authors: ["Mario Alejandro Hernández"],
+        section: "Prácticas y experiencias educativas",
+        pdfUrl: "/PDF/V4/1- articulo_hernandez_ser_humanos.pdf"
+      }
+    ]
+  },
+  {
+    name: "Artículos científicos",
+    articles: [
       {
-        id: "dossier-v3-2",
-        title: "Haciendo memoria en el profesorado de Historia",
-        authors: ["Darío Gutiérrez", "Karin Otero"],
-        section: "Dossier",
-        pdfUrl: "/PDF/V3/2- articulo_gutierrez_otero_memoria.pdf"
-      },
+        id: "cientificos-v4-1",
+        title: "Entre la emancipación pedagógica y la acreditación estatal: Tensiones y prácticas de evaluación en un Bachillerato Popular de Tierra del Fuego, Antártida e Islas del Atlántico Sur, Argentina",
+        authors: ["Gustavo Gabriel Gómez Ciavatelli", "Liliana Mónica Ángel"],
+        section: "Artículos científicos",
+        pdfUrl: "/PDF/V4/2- articulo_gomez_angel.pdf"
+      }
+    ]
+  },
+  {
+    name: "Reseñas bibliográficas",
+    articles: [
       {
-        id: "dossier-v3-3",
-        title: "Entrevista a Beatriz Torres Abelaira",
-        authors: ["Gabriela Fernández"],
-        section: "Dossier",
-        pdfUrl: "/PDF/V3/3- articulo_fernandez_entrevista_torres.pdf"
-      },
-      {
-        id: "dossier-v3-4",
-        title: "Entrevista a Federico Lorenz. Memoria Histórica e Identidad Territorial de Argentina",
+        id: "resenas-v4-1",
+        title: "Reseña: Desde el sur de las ciencias. Cultura, arte y política",
         authors: ["Vanina Carla Perazzo", "Shion-en Cenatiempo"],
-        section: "Dossier",
-        pdfUrl: "/PDF/V3/4- articulo_perazzo_cenatiempo_lorenz.pdf"
-      },
-      {
-        id: "dossier-v3-5",
-        title: "Reseña: Cristina Zárraga, Wata Čis. Cuento antiguo",
-        authors: ["Ana Cecilia Gerrard"],
-        section: "Dossier",
-        pdfUrl: "/PDF/V3/5- articulo_gerrard_resena_zarraga.pdf"
+        section: "Reseñas bibliográficas",
+        pdfUrl: "/PDF/V4/3- articulo_perazzo_cenatiempo_resena.pdf"
       }
     ]
   },
   {
-    name: "Prácticas y experiencias",
+    name: "Entrevistas",
     articles: [
       {
-        id: "practicas-v3-1",
-        title: "La construcción del proyecto institucional en jardines de infantes de la ciudad de Ushuaia: una experiencia de acompañamiento interinstitucional",
-        authors: ["Gustavo Gabriel Gomez Ciavatelli", "Luis Ricardo Páez"],
-        section: "Prácticas y experiencias",
-        pdfUrl: "/PDF/V3/6- articulo_gomez_paez.pdf"
+        id: "entrevistas-v4-1",
+        title: "La dirección escolar como construcción pedagógica y política: los desafíos de hacer que las cosas sucedan. Entrevista a Graciela Krichesky",
+        authors: ["Gustavo Gabriel Gómez Ciavatelli"],
+        section: "Entrevistas",
+        pdfUrl: "/PDF/V4/4- articulo_gomez_entrevista_krichesky.pdf"
       }
     ]
   },
   {
-    name: "Ensayos",
+    name: "Dilemas y coyunturas",
     articles: [
       {
-        id: "ensayos-v3-1",
-        title: "Salvar el trabajo humano: 7 notas sobre las relaciones entre IA y creación artística",
-        authors: ["Alfredo Lèal"],
-        section: "Ensayos",
-        pdfUrl: "/PDF/V3/7- articulo_leal_ia_trabajo.pdf"
-      },
-      {
-        id: "ensayos-v3-2",
-        title: "Plataformas en el fin del mundo: la oferta de ficción seriada en Tierra del Fuego",
-        authors: ["Alfredo Isasmendiz", "Valeria Car"],
-        section: "Ensayos",
-        pdfUrl: "/PDF/V3/8- articulo_isasmendiz_car_plataformas.pdf"
+        id: "dilemas-v4-1",
+        title: "Hijos en depósito. Discapacidad y vulnerabilidad",
+        authors: ["Eliana de Constancio", "Jorgelina Maggio", "Micaela Bartolleli"],
+        section: "Dilemas y coyunturas",
+        pdfUrl: "/PDF/V4/5- articulo_deconstancio_maggio_bartolleli_hijos.pdf"
       }
     ]
   },
@@ -103,11 +92,18 @@ const sections: Section[] = [
     name: "Literaturas Breves",
     articles: [
       {
-        id: "literaturas-v3-1",
-        title: "La lluvia, la nieve y otros menesteres. Implicancias de la observación de la naturaleza en entornos domésticos",
+        id: "literaturas-v4-1",
+        title: "Correteando andamios",
         authors: ["Mario Alejandro Hernández"],
         section: "Literaturas Breves",
-        pdfUrl: "/PDF/V3/9- articulo_hernandez_lluvia_nieve.pdf"
+        pdfUrl: "/PDF/V4/6- articulo_hernandez_correteando_andamios.pdf"
+      },
+      {
+        id: "literaturas-v4-2",
+        title: "Barro",
+        authors: ["Juan Nebeneinander"],
+        section: "Literaturas Breves",
+        pdfUrl: "/PDF/V4/7- articulo_alfonsi_barro.pdf"
       }
     ]
   }
@@ -225,7 +221,7 @@ export default function Home() {
                 <div className="relative flex-shrink-0">
                   <div className="relative inline-block z-10 group">
                   {/* Recuadro sombra detrás de la imagen - desaparece en hover */}
-                  <div className="hidden md:block absolute inset-0 z-0 -translate-x-[22px] translate-y-[10px] transition-opacity duration-500 group-hover:opacity-0" style={{ backgroundColor: '#bcb6a6' }}></div>
+                  <div className="hidden md:block absolute inset-0 z-0 -translate-x-[22px] translate-y-[10px] transition-opacity duration-500 group-hover:opacity-0" style={{ background: 'linear-gradient(90deg, rgba(104,138,165,0.35) 0 33.33%, rgba(210,111,87,0.35) 33.33% 66.66%, rgba(90,114,83,0.35) 66.66% 100%)', filter: 'blur(6px)' }}></div>
                   
                   {/* Imagen */}
                   <div 
@@ -236,8 +232,8 @@ export default function Home() {
                     }}
                   >
                     <Image
-                      src="/3volumen26.png"
-                      alt="Portada de FA revista - Volumen 3"
+                      src="/tapav4.png"
+                      alt="Portada de FA revista - Volumen 4"
                       width={180}
                       height={340}
                       className="w-[180px] h-[340px] md:w-[260px] md:h-[440px] lg:w-[320px] lg:h-[540px] transform md:group-hover:scale-[1.02] transition-transform duration-500 object-contain"
@@ -257,10 +253,10 @@ export default function Home() {
                     Número Actual
                   </h2>
                   <p className="text-lg md:text-xl text-gray-700">
-                    2026  |  Año 2  |  Vol. 3
+                    2026  |  Año 2  |  Vol. 4
                   </p>
                   <p className="text-base md:text-lg text-gray-500 mt-2 italic">
-                    La historia regional en debate. Aportes, desafíos y horizontes colectivos de producción
+                    Arraigo, paisajes, éxodos: trayectorias de las literaturas recientes del continente americano de la Columbia Británica hasta Tierra del Fuego
                   </p>
                 </div>
               </div>
