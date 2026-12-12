@@ -1,3 +1,4 @@
+import type { Metadata } from "next"
 import Image from "next/image"
 import Link from "next/link"
 import { Download, Calendar, FileText, Mail, Clock, CheckCircle, AlertCircle } from "lucide-react"
@@ -6,6 +7,19 @@ import { Card, CardContent } from "@/components/ui/card"
 import { Separator } from "@/components/ui/separator"
 import { Badge } from "@/components/ui/badge"
 import { Accordion, AccordionContent, AccordionItem, AccordionTrigger } from "@/components/ui/accordion"
+
+export const metadata: Metadata = {
+  title: "Convocatoria",
+  description: "Convocatoria abierta de FA revista: dossier \u201c¿Qué Historia enseñar y para qué?\u201d. Recepción de artículos hasta el 31 de marzo de 2027.",
+  alternates: { canonical: "/convocatoria" },
+  openGraph: {
+    title: "Convocatoria | FA revista",
+    description: "Convocatoria abierta de FA revista: dossier \u201c¿Qué Historia enseñar y para qué?\u201d. Recepción de artículos hasta el 31 de marzo de 2027.",
+    url: "/convocatoria",
+    images: [{ url: "/dossier%2027%20Banner.jpg", width: 3780, height: 1890, alt: "Banner del dossier de la convocatoria" }],
+  },
+  twitter: { card: "summary_large_image", images: ["/dossier%2027%20Banner.jpg"] },
+}
 
 export default function ConvocatoriaPage() {
   // Datos de la convocatoria actual
@@ -93,7 +107,7 @@ export default function ConvocatoriaPage() {
       {
         pregunta: "¿Hay algún costo por publicar?",
         respuesta:
-          "No, la revista Koulana no cobra tasas por procesamiento o publicación de artículos. La publicación es completamente gratuita para los autores.",
+          "No, FA revista no cobra tasas por procesamiento o publicación de artículos. La publicación es completamente gratuita para los autores.",
       },
       {
         pregunta: "¿Puedo enviar un artículo que ya ha sido presentado en un congreso?",

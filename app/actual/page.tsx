@@ -147,10 +147,8 @@ const sections: Section[] = [
 export default function ActualPage() {
   const handleDownload = (pdfUrl: string, title: string) => {
     if (!pdfUrl) {
-      console.log('PDF no disponible aún para:', title)
       return
     }
-    console.log('Descargando:', title)
     const link = document.createElement('a')
     link.href = pdfUrl
     link.download = `${title.replace(/[^a-z0-9]/gi, '_').toLowerCase()}.pdf`
@@ -213,7 +211,7 @@ export default function ActualPage() {
                             </div>
                           </div>
                           <Button
-                            onClick={() => article.pdfUrl ? handleDownload(article.pdfUrl, article.title) : console.log('PDF no disponible aún para:', article.title)}
+                            onClick={() => article.pdfUrl && handleDownload(article.pdfUrl, article.title)}
                             className="bg-blue-800 hover:bg-blue-900 text-white ml-4 flex-shrink-0"
                             disabled={!article.pdfUrl}
                           >
@@ -251,7 +249,7 @@ export default function ActualPage() {
                                   </div>
                                 </div>
                                 <Button
-                                  onClick={() => article.pdfUrl ? handleDownload(article.pdfUrl, article.title) : console.log('PDF no disponible aún para:', article.title)}
+                                  onClick={() => article.pdfUrl && handleDownload(article.pdfUrl, article.title)}
                                   className="bg-blue-800 hover:bg-blue-900 text-white ml-4 flex-shrink-0"
                                   disabled={!article.pdfUrl}
                                 >

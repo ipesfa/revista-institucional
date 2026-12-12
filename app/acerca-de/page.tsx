@@ -666,7 +666,7 @@ export default function AcercaDePage() {
                     <div className="relative h-[400px] w-full overflow-hidden rounded-lg">
                       <Image
                         src="/tapa_ISSN.png"
-                        alt="Portada de la revista Koulana"
+                        alt="Portada de FA revista"
                         fill
                         className="object-contain"
                         priority

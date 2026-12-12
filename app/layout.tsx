@@ -7,12 +7,34 @@ import { Inter } from "next/font/google"
 
 const inter = Inter({ subsets: ["latin"] })
 
+const SITE_URL = "https://farevista.ipesfa-ushuaia.edu.ar"
+const DESCRIPTION =
+  "FA revista, revista académica del IPES \u201cFlorentino Ameghino\u201d (Ushuaia, Tierra del Fuego). Prácticas educativas y resistencia cultural. ISSN 3072-8835."
+
 export const metadata: Metadata = {
-  title: "FA Revista",
-  description: "Revista académica FA - Prácticas educativas y resistencia cultural",
-  generator: "v0.dev",
+  metadataBase: new URL(SITE_URL),
+  title: {
+    default: "FA revista",
+    template: "%s | FA revista",
+  },
+  description: DESCRIPTION,
   icons: {
     icon: "/fav4.png",
+  },
+  openGraph: {
+    type: "website",
+    locale: "es_AR",
+    siteName: "FA revista",
+    title: "FA revista",
+    description: DESCRIPTION,
+    url: "/",
+    images: [{ url: "/tapav4.png", width: 512, height: 800, alt: "Tapa del número actual de FA revista" }],
+  },
+  twitter: {
+    card: "summary",
+    title: "FA revista",
+    description: DESCRIPTION,
+    images: ["/tapav4.png"],
   },
 }
 
@@ -22,10 +44,7 @@ export default function RootLayout({
   children: React.ReactNode
 }>) {
   return (
-    <html lang="en">
-      <head>
-        <link rel="icon" href="/fav4.png" type="image/png" />
-      </head>
+    <html lang="es">
       <body className={inter.className}>
         <div className="flex min-h-screen flex-col">
           <Header />

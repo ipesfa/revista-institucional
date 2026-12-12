@@ -114,10 +114,8 @@ export default function Home() {
 
   const handleDownload = (pdfUrl: string, title: string) => {
     if (!pdfUrl) {
-      console.log('PDF no disponible aún para:', title)
       return
     }
-    console.log('Descargando:', title)
     const link = document.createElement('a')
     link.href = pdfUrl
     link.download = `${title.replace(/[^a-z0-9]/gi, '_').toLowerCase()}.pdf`
@@ -128,7 +126,6 @@ export default function Home() {
 
   const handlePreview = (pdfUrl: string, title: string) => {
     if (!pdfUrl) {
-      console.log('PDF no disponible aún para:', title)
       return
     }
     setPreviewPdf({ url: pdfUrl, title })
@@ -145,7 +142,7 @@ export default function Home() {
               <div className="relative w-[100px] h-[140px]">
                 <Image
                   src="/tapa_ISSN.png"
-                  alt="Portada de la revista Koulana"
+                  alt="Portada de FA revista"
                   width={100}
                   height={140}
                   className="object-contain shadow-md"
